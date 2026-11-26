@@ -12,7 +12,7 @@ One line, an excuse that almost worked: my excuse almost worked — the dog ate 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (114 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (118 characters, one line, deterministic).
 
 ---
 
